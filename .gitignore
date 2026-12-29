@@ -1,0 +1,15 @@
+# Private or written by Herdr: never commit these
+AGENTS.local.md
+config/core/
+shared.json
+data/
+seen.json
+installed.json
+window*.json
+favicons/
+usage-limits.json
+.env*
+*.log
+*.sock
+config/desktop/mods/*/gpui-kit.d.ts
+config/desktop/mods/*/jsconfig.json

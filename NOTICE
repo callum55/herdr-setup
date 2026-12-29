@@ -1,0 +1,20 @@
+herdr-setup by callum55
+
+This repo contains changed copies of files from Herdr Desktop App 0.1.21
+(https://github.com/herdrdev/herdr-app), licensed under Apache-2.0. See LICENSE.
+
+  config/desktop/layouts/callum-glass.json   from the layout "main"
+  config/desktop/mods/glass-side             from the mod "sheet-side"
+  config/desktop/mods/glass-tabs             from the mod "sheet-tabs"
+  config/desktop/mods/glass-pane             from the mod "sheet-pane"
+  config/desktop/mods/glass-status           from the mod "workspace-status"
+
+The other code here is also under Apache-2.0.
+
+Not under Apache-2.0:
+
+  config/desktop/mods/glass-side/fonts       Schibsted Grotesk, SIL Open Font License (see the file there)
+  config/desktop/mods/glass-side/pictures    pictures of Callum and Teddy, all rights reserved
+  config/desktop/mods/glass-teddy/clips      Teddy GIFs, all rights reserved
+
+This is a personal setup. It is not an official Herdr project.
